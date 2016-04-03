@@ -6,12 +6,12 @@ This standard is intended to provide a way to configure a shell command in 2 way
 The key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT", "SHOULD", "SHOULD NOT", "RECOMMENDED", "MAY", and "OPTIONAL" in this document are to be interpreted as described in [RFC 2119](http://tools.ietf.org/html/rfc2119).
 
 ## 1. Vocabulary
-A **shell command** is an instruction that is intended to be executed by a CLI shell.
-A **main command** is the global name of a command or alias, or its relative or absolute path, such as `composer` or `/usr/local/bin/composer`.
+A **shell command** is an instruction that is intended to be executed by a CLI shell.  
+A **main command** is the global name of a command or alias, or its relative or absolute path, such as `composer` or `/usr/local/bin/composer`.  
 A **sub command** is a command that is passed to the main command that indicates the more specific action to perform, such as `install` in `composer install`.  
-A **command argument** is a human-readable variable passed to a command that gives it some value, or indicates the presence of some condition (i.e. "boolean"), often longer than 1 character in length, and is prefixed with `--` (two dashes), such as the `name` in `composer init --name "example/project"`. It may or may not have a value, such as `"example/project"` in the previous example.
-A **command flag** is a 1-character variable prefixed with `-` (one dash), and may represent the presence of some condition (i.e. "boolean"), or have a value following it. An example could be the `N` in `composer search -N monolog`.
-A **command parameter** is the main variable passed to a command, often representing something that the command will act *upon*. It appears at the end of the command text, and is not the value of an argument or flag. An example could be the `monolog` in `composer search -N monolog`.
+A **command argument** is a human-readable variable passed to a command that gives it some value, or indicates the presence of some condition (i.e. "boolean"), often longer than 1 character in length, and is prefixed with `--` (two dashes), such as the `name` in `composer init --name "example/project"`. It may or may not have a value, such as `"example/project"` in the previous example.  
+A **command flag** is a 1-character variable prefixed with `-` (one dash), and may represent the presence of some condition (i.e. "boolean"), or have a value following it. An example could be the `N` in `composer search -N monolog`.  
+A **command parameter** is the main variable passed to a command, often representing something that the command will act *upon*. It appears at the end of the command text, and is not the value of an argument or flag. An example could be the `monolog` in `composer search -N monolog`.  
 
 ## 2. Specification
 To make use of this standard, the `ConfigurableCommandInterface` MUST be implemented. Additionally, `MutableCommandInterface` MAY also be implemented.
